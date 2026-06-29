@@ -263,14 +263,14 @@ function AssistantPageInner() {
 
   return (
     <div>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 16 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 16, gap: 12 }}>
         <div>
           <div className="page-title" style={{ marginBottom: 4 }}>AI Farm Assistant</div>
           <div className="page-subtitle" style={{ marginBottom: 0 }}>
             Chat with AI powered by GPT-4 • Supports 22 Indian languages
           </div>
         </div>
-        <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+        <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap" }}>
           <button
             onClick={clearChat}
             style={{
@@ -311,8 +311,8 @@ function AssistantPageInner() {
         </div>
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 280px", gap: 20 }}>
-        <div className="card" style={{ display: "flex", flexDirection: "column", height: 560 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: 20 }}>
+        <div className="card" style={{ display: "flex", flexDirection: "column", height: "min(560px, 65vh)", order: 1 }}>
           <div style={{ flex: 1, overflowY: "auto", padding: "4px 0", display: "flex", flexDirection: "column", gap: 12 }}>
             {messages.map((m) => (
               <div key={m.id} style={{ display: "flex", gap: 10, alignItems: "flex-start", flexDirection: m.role === "user" ? "row-reverse" : "row" }}>
@@ -449,7 +449,7 @@ function AssistantPageInner() {
           `}</style>
         </div>
 
-        <div className="card" style={{ height: "fit-content" }}>
+        <div className="card" style={{ height: "fit-content", order: 2 }}>
           <div className="section-title">
             {lang === "ta" ? "அவசர் கேள்விகள்" : lang === "te" ? "అవసర ప్రశ్నలు" : lang === "ml" ? "ടെക്ക് ചോദ്യങ്ങൾ" : lang === "kn" ? "ಉತ್ಸಾಹ ಪ್ರಶ್ನೆಗಳು" : lang === "hi" ? "त्वरित प्रश्न" : "Quick Questions"}
           </div>

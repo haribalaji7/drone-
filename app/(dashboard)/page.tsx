@@ -125,17 +125,19 @@ export default function HomePage() {
           color: "white", 
           marginBottom: 24, 
           display: "flex", 
+          flexWrap: "wrap",
           justifyContent: "space-between", 
           alignItems: "center",
+          gap: 12,
           border: "1px solid #059669",
           padding: "16px 24px"
         }}>
-          <div>
+          <div style={{ flex: 1, minWidth: 200 }}>
             <div style={{ fontWeight: 600, fontSize: 16, marginBottom: 4 }}>Complete Your Farm Setup</div>
             <div style={{ fontSize: 13, opacity: 0.9 }}>To get more accurate AI advice, please provide your farm&apos;s location and soil type.</div>
           </div>
           <Link href="/setup">
-            <button className="btn btn-green" style={{ background: "white", color: "#065f46", border: "none", fontWeight: 600 }}>
+            <button className="btn btn-green" style={{ background: "white", color: "#065f46", border: "none", fontWeight: 600, whiteSpace: "nowrap" }}>
               Start Wizard
             </button>
           </Link>
@@ -144,7 +146,7 @@ export default function HomePage() {
 
       {setupData && (
         <div className="card" style={{ marginBottom: 24, background: "var(--bg-page)", border: "1px solid var(--border-color)" }}>
-          <div style={{ display: "flex", gap: 32 }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px" }}>
             <div>
               <div className="stat-label">Farm Location</div>
               <div style={{ fontWeight: 600, color: "var(--green-primary)" }}>{setupData.location}</div>
@@ -167,7 +169,7 @@ export default function HomePage() {
             <Cloud size={16} color="#16a34a" />
             <span style={{ fontWeight: 600, fontSize: 14 }}>Current weather</span>
           </div>
-          <div style={{ display: "flex", gap: 24 }}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 24px" }}>
             <div>
               <div className="stat-label">Air temperature</div>
               <div className="stat-value">{mounted ? <CountUp end={displayTemp} /> : displayTemp}°C</div>

@@ -216,7 +216,7 @@ export default function CropPricePage() {
         </div>
       )}
 
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
+      <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, gap: 8 }}>
         <div className="section-title">{commodity} Prices in {state === "All" ? "All States" : state.replace(/_/g, ' ')}</div>
         <div style={{ fontSize: 13, color: '#888' }}>{data.length} mandis found • Avg: ₹{avgPrice}</div>
       </div>

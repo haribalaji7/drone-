@@ -61,7 +61,7 @@ export default function SidePanel({ isOpen, onClose, loading, result, error }: S
         position: "fixed",
         top: 0,
         right: 0,
-        width: 400,
+        width: "min(400px, 100vw)",
         maxWidth: "100vw",
         height: "100vh",
         background: "white",

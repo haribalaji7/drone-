@@ -126,14 +126,14 @@ function HelplinePageInner() {
 
   return (
     <div>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 20 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", marginBottom: 20, gap: 12 }}>
         <div>
           <div className="page-title" style={{ marginBottom: 4 }}>{t.pageTitle}</div>
           <div className="page-subtitle" style={{ marginBottom: 0 }}>
             {t.pageSubtitle}
           </div>
         </div>
-        <div style={{ display: "flex", gap: 8 }}>
+        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
           <select
             value={lang}
             onChange={(e) => setLang(e.target.value as LanguageCode)}
@@ -164,7 +164,7 @@ function HelplinePageInner() {
         </div>
       </div>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: 20 }}>
         <div>
           <div className="section-title" style={{ marginBottom: 12, display: "flex", alignItems: "center", gap: 8 }}>
             <Shield size={16} style={{ color: "#ef4444" }} />

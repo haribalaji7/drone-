@@ -21,7 +21,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     supabase.auth.getSession()
-      .then(({ data: { session } }) => {
+      .then((response) => {
+        const session = response.data?.session;
         setSession(session);
         setUser(session?.user ?? null);
         setLoading(false);

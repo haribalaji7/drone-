@@ -1,0 +1,40 @@
+
+> a7@0.1.0 next:dev
+> next dev --turbo
+
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.17.4.156:3000
+✓ Ready in 601ms
+
+ GET / 200 in 519ms (next.js: 267ms, application-code: 252ms)
+ GET /setup 200 in 389ms (next.js: 144ms, application-code: 245ms)
+ GET /scan 200 in 595ms (next.js: 152ms, application-code: 442ms)
+ GET /scan 200 in 486ms (next.js: 18ms, application-code: 469ms)
+ GET /scan 200 in 421ms (next.js: 19ms, application-code: 402ms)
+ GET /scan 200 in 422ms (next.js: 91ms, application-code: 330ms)
+ GET /scan 200 in 423ms (next.js: 154ms, application-code: 269ms)
+ GET /scan 200 in 489ms (next.js: 214ms, application-code: 275ms)
+ GET /scan 200 in 425ms (next.js: 40ms, application-code: 385ms)
+ GET /scan 200 in 333ms (next.js: 24ms, application-code: 308ms)
+ GET /scan 200 in 301ms (next.js: 14ms, application-code: 287ms)
+ GET /scan 200 in 302ms (next.js: 69ms, application-code: 232ms)
+ GET /scan 200 in 357ms (next.js: 125ms, application-code: 232ms)
+ GET /scan 200 in 249ms (next.js: 71ms, application-code: 178ms)
+ GET /scan 200 in 427ms (next.js: 13ms, application-code: 414ms)
+ GET /scan 200 in 376ms (next.js: 12ms, application-code: 364ms)
+ GET /scan 200 in 523ms (next.js: 16ms, application-code: 507ms)
+ GET /scan 200 in 524ms (next.js: 75ms, application-code: 449ms)
+ GET /scan 200 in 688ms (next.js: 22ms, application-code: 666ms)
+ GET /scan 200 in 301ms (next.js: 29ms, application-code: 273ms)
+ GET /scan 200 in 687ms (next.js: 65ms, application-code: 622ms)
+ GET /scan 200 in 624ms (next.js: 10ms, application-code: 614ms)
+ GET / 200 in 51ms (next.js: 5ms, application-code: 46ms)
+✓ Compiled in 1762ms
+ GET /scan 200 in 248ms (next.js: 51ms, application-code: 198ms)
+ GET / 200 in 48ms (next.js: 11ms, application-code: 37ms)
+ GET /setup 200 in 43ms (next.js: 5ms, application-code: 38ms)
+ GET /setup 200 in 36ms (next.js: 3ms, application-code: 33ms)
+ GET /setup 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ GET /setup 200 in 54ms (next.js: 3ms, application-code: 51ms)
+ GET / 200 in 43ms (next.js: 3ms, application-code: 39ms)

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 import { useState, useCallback, useEffect } from "react";
 import dynamic from "next/dynamic";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
@@ -301,6 +301,7 @@ export default function SatellitePage() {
         <div className="card">
           <div className="section-title">Zone Health Summary</div>
           {result ? (
+            <div className="table-wrap">
             <table className="table">
               <thead>
                 <tr><th>Zone</th><th>NDVI Range</th><th>Coverage</th><th>Status</th></tr>
@@ -319,6 +320,7 @@ export default function SatellitePage() {
                 ))}
               </tbody>
             </table>
+            </div>
           ) : (
             <div style={{ height: 180, display: "flex", alignItems: "center", justifyContent: "center", color: "#9ca3af" }}>No data yet</div>
           )}

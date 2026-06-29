@@ -94,7 +94,7 @@ export default function MapView({ onLocationSelect, selectedLocation }: MapViewP
   }, [onLocationSelect]);
 
   return (
-    <div style={{ height: 420, borderRadius: 10, overflow: "hidden", position: "relative" }}>
+    <div style={{ height: "min(420px, 60vh)", minHeight: 250, borderRadius: 10, overflow: "hidden", position: "relative" }}>
       <style>{`
         @keyframes pulse {
           0% { transform: scale(1); opacity: 1; }

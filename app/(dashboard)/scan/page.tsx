@@ -151,9 +151,7 @@ function DiseaseScanner() {
       const formData = new FormData();
       formData.append("file", file);
       
-      const response = await axios.post("http://localhost:8000/predict/disease", formData, {
-        headers: { "Content-Type": "multipart/form-data" },
-      });
+      const response = await axios.post("/api/scan/predict-disease", formData);
       
       setScanning(false);
       
@@ -526,7 +524,7 @@ function CropRecommender() {
     setResult(null);
     
     try {
-      const response = await axios.post<PredictionResult>("http://localhost:8000/predict/crop", {
+      const response = await axios.post<PredictionResult>("/api/scan/predict-crop", {
         nitrogen: parseFloat(nitrogen),
         phosphorus: parseFloat(phosphorus),
         potassium: parseFloat(potassium),
@@ -535,7 +533,7 @@ function CropRecommender() {
       });
       setResult(response.data);
     } catch (err) {
-      setError("Failed to get recommendations. Make sure the ML backend is running on port 8000.");
+      setError("Failed to get recommendations. Make sure the ML backend is running.");
       console.warn("Crop prediction backend unavailable:", err);
     } finally {
       setLoading(false);

@@ -118,7 +118,7 @@ export default function FeedbackPage() {
             </select>
           </div>
 
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16 }}>
+          <div className="grid-2" style={{ gap: 16 }}>
             <div className="field">
               <label className="field-label">Name (Optional)</label>
               <input

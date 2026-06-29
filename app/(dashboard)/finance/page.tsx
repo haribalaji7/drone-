@@ -112,7 +112,7 @@ export default function FinancePage() {
       )}
 
       {/* Header */}
-      <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", marginBottom: 24 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "space-between", marginBottom: 24, gap: 12 }}>
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
             <span style={{ fontSize: 20 }}>💰</span>
@@ -169,7 +169,7 @@ export default function FinancePage() {
             </button>
           </div>
 
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr", gap: 12, marginBottom: 12 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "1fr", gap: 12, marginBottom: 12 }}>
             <div>
               <label className="form-label">Category *</label>
               <select className="form-select" value={form.category} onChange={e => setForm(f => ({ ...f, category: e.target.value }))}>
@@ -241,6 +241,7 @@ export default function FinancePage() {
           </div>
         </div>
 
+        <div className="table-wrap">
         <table className="table">
           <thead>
             <tr>
@@ -281,6 +282,7 @@ export default function FinancePage() {
             )}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   );

@@ -246,7 +246,7 @@ export default function WeatherPage() {
       <div className="page-subtitle">Real-time weather data and forecasts for your farm location</div>
 
       <div className="card" style={{ marginBottom: 20, background: "linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%)", border: "1px solid #86efac" }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
           <div>
             <div style={{ fontSize: 13, color: "#15803d", fontWeight: 600 }}>📍 {weather!.location.name} ({weather!.location.lat.toFixed(2)}°, {weather!.location.lng.toFixed(2)}°)</div>
             <div style={{ fontSize: 32, fontWeight: 700, color: "#14532d", margin: "8px 0 4px" }}>{weather!.temperature}°C</div>
@@ -284,6 +284,7 @@ export default function WeatherPage() {
 
       <div className="card">
         <div className="section-title">7-Day Forecast</div>
+        <div className="table-wrap">
         <table className="table">
           <thead>
             <tr>
@@ -308,6 +309,7 @@ export default function WeatherPage() {
             ))}
           </tbody>
         </table>
+        </div>
       </div>
     </div>
   );
